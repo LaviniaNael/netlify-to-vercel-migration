@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# Migration State & Reports
+storage/
+report.json
+report.md
+vercel-configs/
+
+# Playwright Auth Cache
+playwright/auth.json
+playwright/.auth/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
